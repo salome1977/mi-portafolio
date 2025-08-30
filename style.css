@@ -1,0 +1,50 @@
+/* Estilo generales para todo el cuerpo de la pagina */
+body {
+    font-family: Brush Script MT; /* Fuente de todo el texto */
+    margin: 0; /* Elimina margenes predeterminados */
+    padding: 0; /* Elimina relleno predeterminado */ 
+    background-color: #F4f4f4; /* Color de fondo claro */
+    color: #f4f4f4; /* Color de texto principal */
+    line-height: 1.6; /* Espaciado entre lineas */
+    text-align: center; /* Centra el texto */
+}
+/* Estilo para el encabezado */
+header {
+    background: #FF0830; /* Color de fondo oscuro */
+    color: #fff; /* Color de texto blanco */
+    padding: 10px 0; /* Relleno superior e inferior */
+    text-align: center; /* Centra el texto */
+}
+/* Estilo para los enlaces */
+#sobre-mi img {
+    width: 150px; /* Ancho de la imagen */
+    height: 150px; /* Alto de la imagen */
+    border-radius: 50%; /* Hace la imagen circular */
+    object-fit: cover; /* Asegura que la imagen no se distorsione */
+    border: 3px solid #77aaff; /* Borde blanco alrededor de la imagen */
+    text-align: center; /* Centra la imagen */
+} 
+/* Estilo para las secciones principales */
+section {
+    padding: 2rem; /* Espacio interno */
+    margin: 2rem auto; /* Centra la sección y añade margen */
+    background: #AC5CF2; /* fondo blanco para las secciones */
+    border-radius: 8px; /* Bordes redondeados */
+    max-width: 800px; /* Ancho máximo de la sección */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+}
+/* Estilo para los títulos de las secciones */
+h2 {
+    color: #77aaff; /* Color azul para los títulos */
+    text-align: center;
+}
+/* Estilo para el pie de pagina (footer) */
+footer {
+    background: #F27A5C; /* Color de fondo oscuro */
+    color: #fff; /* Color de texto blanco */
+    text-align: center; /* Centra el texto */
+    padding: 1rem 0; /* Relleno superior e inferior */
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
